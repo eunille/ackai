@@ -10,10 +10,12 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "agora-access-token": "^2.0.4",
+    "agora-token": "^2.0.5",
     "aws-sdk": "^2.1548.0",
     "bcrypt": "^5.1.1",
+    "dotenv": "^17.2.3",
     "express": "^5.1.0",
-    "jsonwebtoken": "^9.0.2",
-    "dotenv": "^17.2.3"
+    "jsonwebtoken": "^9.0.2"
   }
 }
